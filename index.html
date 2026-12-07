@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Gurukripa Restaurant · Menu · Housing Board, Bhilai</title>
+  <meta name="description" content="Menu of Gurukripa Restaurant, Housing Board, Bhilai. Choose your dishes and order on WhatsApp.">
+  <meta name="theme-color" content="#F5B21B">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23F5B21B'/%3E%3Ctext x='32' y='47' font-family='Arial,sans-serif' font-size='40' font-weight='700' text-anchor='middle' fill='%2322150C'%3EG%3C/text%3E%3C/svg%3E">
+  <link rel="preload" href="assets/fonts/khand-700-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/mukta-600-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Icon set (drawn once, reused with <use>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M20 20l-3.6-3.6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0113 0c0 5.4-6.5 11-6.5 11z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/><circle cx="12" cy="10" r="2.3" fill="currentColor"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path fill="currentColor" d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></symbol>
+  </svg>
+
+  <a class="skip" href="#menu">Skip to menu</a>
+
+  <!-- Restaurant name (signboard) -->
+  <header class="signboard">
+    <div class="signboard__inner">
+      <h1 class="signboard__name">Gurukripa</h1>
+      <div class="signboard__row">
+        <span class="signboard__word">Restaurant</span>
+        <span class="signboard__hindi" lang="hi">गुरुकृपा</span>
+      </div>
+      <p class="signboard__place">
+        <svg class="icon" aria-hidden="true"><use href="#i-pin"/></svg>
+        Housing Board, Bhilai
+      </p>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Food banner: replace assets/images/banner.jpg with your own photo -->
+    <section class="banner" aria-label="Welcome">
+      <img class="banner__img" src="assets/images/banner.jpg" alt="Plates of Indian food served at the table" width="1280" height="720" fetchpriority="high">
+      <p class="banner__text">Pick your dishes.<br>Order on WhatsApp.</p>
+    </section>
+
+    <!-- Search + categories (sticks to the top while scrolling) -->
+    <div class="toolbar" id="toolbar">
+      <div class="toolbar__inner">
+        <div class="search">
+          <svg class="icon search__icon" aria-hidden="true"><use href="#i-search"/></svg>
+          <input class="search__input" id="search" type="search" placeholder="Search dishes, e.g. paneer" autocomplete="off" enterkeyhint="search" aria-label="Search dishes">
+          <button class="search__clear" id="search-clear" type="button" aria-label="Clear search" hidden>
+            <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+          </button>
+        </div>
+        <nav class="chips" id="chips" aria-label="Menu categories"></nav>
+      </div>
+    </div>
+
+    <!-- Menu (built from the MENU list in script.js) -->
+    <div class="menu" id="menu" tabindex="-1"></div>
+
+    <div class="empty" id="empty" hidden>
+      <p class="empty__title">No dishes found</p>
+      <p class="empty__text">Nothing on the menu matches “<span id="empty-query"></span>”.</p>
+      <button class="btn-outline" id="empty-clear" type="button">Clear search</button>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p class="footer__name">Gurukripa Restaurant</p>
+    <p>Housing Board, Bhilai, Chhattisgarh</p>
+  </footer>
+
+  <!-- Floating cart button -->
+  <button class="cartbar" id="cartbar" type="button" aria-haspopup="dialog" aria-controls="drawer" hidden>
+    <span class="cartbar__count" id="cartbar-count">0</span>
+    <span class="cartbar__items" id="cartbar-items">items</span>
+    <span class="cartbar__total" id="cartbar-total">₹0</span>
+    <span class="cartbar__cta">View order <svg class="icon" aria-hidden="true"><use href="#i-chevron"/></svg></span>
+  </button>
+
+  <!-- Cart drawer -->
+  <div class="drawer" id="drawer" hidden>
+    <div class="drawer__backdrop" data-close></div>
+    <section class="drawer__panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title">
+      <header class="drawer__head">
+        <h2 class="drawer__title" id="drawer-title">Your order</h2>
+        <span class="drawer__count" id="drawer-count"></span>
+        <button class="icon-btn" type="button" data-close aria-label="Close order">
+          <svg class="icon" aria-hidden="true"><use href="#i-x"/></svg>
+        </button>
+      </header>
+
+      <div class="drawer__body" id="drawer-body">
+        <div class="bill-wrap" id="bill-wrap">
+          <div class="bill">
+            <div class="bill__head">
+              <p class="bill__name">Gurukripa Restaurant</p>
+              <p class="bill__place">Housing Board, Bhilai</p>
+            </div>
+            <ul class="bill__items" id="bill-items"></ul>
+            <div class="bill__total">
+              <span>Total</span>
+              <span class="bill__total-amt" id="bill-total">₹0</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="cart-empty" id="cart-empty" hidden>
+          <p class="cart-empty__title">Your order is empty</p>
+          <p class="cart-empty__text">Add a few dishes from the menu to get started.</p>
+          <button class="btn-outline" type="button" data-close>Back to menu</button>
+        </div>
+
+        <div class="fields" id="fields">
+          <div class="field" id="table-field">
+            <label class="field__label" for="table">Table number <span class="field__req">Required</span></label>
+            <input class="field__input field__input--table" id="table" type="text" inputmode="numeric" autocomplete="off" maxlength="6" placeholder="e.g. 4" aria-describedby="table-error">
+            <p class="field__error" id="table-error" hidden>Please enter your table number so we know where to serve your food.</p>
+          </div>
+          <div class="field">
+            <label class="field__label" for="notes">Special instructions <span class="field__opt">Optional</span></label>
+            <textarea class="field__input" id="notes" rows="3" maxlength="300" placeholder="e.g. Less spicy, no onion"></textarea>
+          </div>
+        </div>
+      </div>
+
+      <footer class="drawer__foot" id="drawer-foot">
+        <button class="wa-btn" id="order-btn" type="button">
+          <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"/></svg>
+          <span>ORDER ON WHATSAPP</span>
+        </button>
+        <p class="drawer__hint">WhatsApp opens with your order typed in. Just press Send.</p>
+      </footer>
+    </section>
+  </div>
+
+  <div class="sr-only" id="live" aria-live="polite"></div>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
