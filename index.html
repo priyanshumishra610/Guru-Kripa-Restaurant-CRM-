@@ -28,7 +28,9 @@
 
   <!-- Restaurant name (signboard) -->
   <header class="signboard">
+    <div class="signboard__glow" aria-hidden="true"></div>
     <div class="signboard__inner">
+      <p class="signboard__eyebrow">Dine-in menu</p>
       <h1 class="signboard__name">Gurukripa</h1>
       <div class="signboard__row">
         <span class="signboard__word">Restaurant</span>
@@ -44,8 +46,13 @@
   <main id="main">
     <!-- Food banner: replace assets/images/banner.jpg with your own photo -->
     <section class="banner" aria-label="Welcome">
-      <img class="banner__img" src="assets/images/banner.jpg" alt="Plates of Indian food served at the table" width="1280" height="720" fetchpriority="high">
-      <p class="banner__text">Pick your dishes.<br>Order on WhatsApp.</p>
+      <div class="banner__frame">
+        <img class="banner__img" src="assets/images/banner.jpg" alt="Plates of Indian food served at the table" width="1280" height="720" fetchpriority="high">
+        <div class="banner__scrim" aria-hidden="true"></div>
+        <div class="banner__copy">
+          <p class="banner__text">Pick your dishes.<br>Order on WhatsApp.</p>
+        </div>
+      </div>
     </section>
 
     <!-- Search + categories (sticks to the top while scrolling) -->
@@ -73,8 +80,10 @@
   </main>
 
   <footer class="footer">
+    <div class="footer__mark" aria-hidden="true">G</div>
     <p class="footer__name">Gurukripa Restaurant</p>
-    <p>Housing Board, Bhilai, Chhattisgarh</p>
+    <p class="footer__place">Housing Board, Bhilai, Chhattisgarh</p>
+    <p class="footer__note">Order ready on WhatsApp · Served fresh</p>
   </footer>
 
   <!-- Floating cart button -->
